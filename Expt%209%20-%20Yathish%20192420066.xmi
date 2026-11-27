@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uml="http://schema.omg.org/spec/UML/2.1">
+  <xmi:Documentation exporter="umbrello uml modeller 26.11.70-432debe (experimental) http://umbrello.kde.org" exporterVersion="2.0.4"/>
+  <uml:Model xmi:id="m1" name="UML Model">
+    <packagedElement xmi:type="uml:Stereotype" xmi:id="folder" name="folder"/>
+    <packagedElement xmi:type="uml:Stereotype" xmi:id="dataType" name="dataType"/>
+    <packagedElement xmi:type="uml:Model" xmi:id="Logical_View" name="Logical View" stereotype="folder">
+      <uml:Package xmi:id="Datatypes" name="Datatypes" stereotype="folder">
+        <packagedElement xmi:type="uml:DataType" xmi:id="uxWhRWneLP7Bx" name="char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uK2N0Bo7Mbq39" name="int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uvcjvKtL8tVwW" name="float" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u4nT3bweuyhzD" name="double" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uC5sx9MiIBnSi" name="bool" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uTPoyqQPXfoPT" name="string" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uVvXZjbuwOrSQ" name="unsigned char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u3YXaIICixpJL" name="signed char" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uxV2OepSk31nt" name="unsigned int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uocR8aIrm6Jy3" name="signed int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uSi2uxQzcTLrb" name="short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uttktQ6tbbYtQ" name="unsigned short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="u74e8Gkn57DfN" name="signed short int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uB0WWYo9KfQL2" name="long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uoBum9x5tOxb4" name="signed long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uZH6EWyPGph47" name="unsigned long int" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="ubLikMprqbGgk" name="long double" stereotype="dataType"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="uX4abDLqoSQ9J" name="wchar_t" stereotype="dataType"/>
+      </uml:Package>
+      <packagedElement xmi:type="uml:Class" xmi:id="ubQdJEeE4j9X1" name="user">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="uInIU0ZjDv56X" name="userId" visibility="private" type="uK2N0Bo7Mbq39"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="urcDy5nm7vY8D" name="userName" visibility="private" type="uTPoyqQPXfoPT"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="u9ATIbrqz6HQK" name="email" visibility="private" type="uTPoyqQPXfoPT"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="utKDCf2Ke91fa" name="login"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="uD94J1y4KpjgR" name="readbook"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="ufdN7CFw5igJF" name="Ebook">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="u4weLhq29TENA" name="bookId" visibility="private" type="uK2N0Bo7Mbq39"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="uHqIV8YNazjiL" name="title" visibility="private" type="uTPoyqQPXfoPT"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="uoXKJdVKxwmFY" name="author" visibility="private" type="uTPoyqQPXfoPT"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="uNsQLcE9P39q1" name="displayBook"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="uR8B4Do9YtvCT" name="updatebook"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="ukaRKOEKxPznj" name="ReadingHistory">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="u8OODMOP8x6Ix" name="historyId" visibility="private" type="uK2N0Bo7Mbq39"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="uNAZxKKH4S6EN" name="readDate" visibility="private" type="uK2N0Bo7Mbq39"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="uoAyLu5P5HmeH" name="saveHistory"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="u6MEioUEkTpBy" name="Database">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="u9ieYzzmTsJi1" name="databaseId" visibility="private" type="uK2N0Bo7Mbq39"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="uSRDBpfMHFkYy" name="backup details" visibility="private" type="uTPoyqQPXfoPT"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="uK9vOVfY99yX4" name="storedata"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="uYglsdaEMuMXi" name="backup data"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="usvDFwkGRYp6j" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ul1UYlcExemh8" name="" type="ubQdJEeE4j9X1" multiplicity="1" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="urkfIk8tYlhID" name="" type="ufdN7CFw5igJF" multiplicity="*" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="ulVHlv54mKnYC" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uEJRzVMMdGsrI" name="" type="ufdN7CFw5igJF" multiplicity="1" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uNlBthugAkcTU" name="" type="ukaRKOEKxPznj" multiplicity="1" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uI0oz2yUV2eT6" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ulqtVhk7VnzEL" name="" type="ukaRKOEKxPznj" multiplicity="1" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uBdwghNycs9Cv" name="" type="u6MEioUEkTpBy" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="uVBSICgePEVr4" name="users"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="uNCapFD4aWaZl" name="system"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="uJBqxQzMhoDlM" name="database"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="ux6qDPpO0h4Ba" name="book package">
+        <packagedElement xmi:type="uml:Dependency" xmi:id="uwGjyhZQllVJc" name="" client="ux6qDPpO0h4Ba" supplier="uzw1aAQU3MU7L"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="uzw1aAQU3MU7L" name="reading package">
+        <packagedElement xmi:type="uml:Dependency" xmi:id="uwGjyhZQllVJc" name="" client="ux6qDPpO0h4Ba" supplier="uzw1aAQU3MU7L"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="uxzTcX5FThIsi" name="" client="uzw1aAQU3MU7L" supplier="uvVUfuBI54BOR"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="uvVUfuBI54BOR" name="database paclage">
+        <packagedElement xmi:type="uml:Dependency" xmi:id="uxzTcX5FThIsi" name="" client="uzw1aAQU3MU7L" supplier="uvVUfuBI54BOR"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="umjuhFFHQbx1C" name="" client="uvVUfuBI54BOR" supplier="u3xVYdFHz7ISk"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="u3xVYdFHz7ISk" name="backup package">
+        <packagedElement xmi:type="uml:Dependency" xmi:id="umjuhFFHQbx1C" name="" client="uvVUfuBI54BOR" supplier="u3xVYdFHz7ISk"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="uwGjyhZQllVJc" name="" client="ux6qDPpO0h4Ba" supplier="uzw1aAQU3MU7L"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="uxzTcX5FThIsi" name="" client="uzw1aAQU3MU7L" supplier="uvVUfuBI54BOR"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="umjuhFFHQbx1C" name="" client="uvVUfuBI54BOR" supplier="u3xVYdFHz7ISk"/>
+      <xmi:Extension extender="umbrello">
+        <diagrams resolution="96">
+          <diagram xmi.id="udxp3IoTHRsSl" name="class diagram" type="1" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets/>
+            <messages/>
+            <associations/>
+          </diagram>
+          <diagram xmi.id="uUwUEhCxR40HY" name="Yathish 192420066-class daigram" type="1" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <classwidget xmi.id="ukaRKOEKxPznj" localid="u2HNh4CJ50jz9" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="463" y="392.5" width="154" height="127" isinstance="0" showstereotype="2" showoperations="1" showpubliconly="0" showopsigs="601" showpackage="1" showscope="1" showattributes="1" showattsigs="601" showdocumentation="0"/>
+              <classwidget xmi.id="u6MEioUEkTpBy" localid="uqyvbJhcKEh7U" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="169" y="392.5" width="156" height="127" isinstance="0" showstereotype="2" showoperations="1" showpubliconly="0" showopsigs="601" showpackage="1" showscope="1" showattributes="1" showattsigs="601" showdocumentation="0"/>
+              <classwidget xmi.id="ufdN7CFw5igJF" localid="u8ak789v0UNHR" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="463" y="194" width="154" height="116" isinstance="0" showstereotype="2" showoperations="1" showpubliconly="0" showopsigs="601" showpackage="1" showscope="1" showattributes="1" showattsigs="601" showdocumentation="0"/>
+              <classwidget xmi.id="ubQdJEeE4j9X1" localid="ugKr7JeDm0Dl5" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="169" y="194" width="145" height="116" isinstance="0" showstereotype="2" showoperations="1" showpubliconly="0" showopsigs="601" showpackage="1" showscope="1" showattributes="1" showattsigs="601" showdocumentation="0"/>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="usvDFwkGRYp6j" localid="unU1VNkeCzAxj" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="ubQdJEeE4j9X1" widgetbid="ufdN7CFw5igJF" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="ueWQv6eIM12tN" localid="u98UJDGsLb1dR" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="316" y="230" width="14" height="20" isinstance="0" showstereotype="2" text="1" pretext="" posttext="" role="701"/>
+                <floatingtext xmi.id="uB2LG25P3oQp4" localid="uRZcJMjwTFj1K" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="448" y="230" width="13" height="20" isinstance="0" showstereotype="2" text="*" pretext="" posttext="" role="702"/>
+                <linepath layout="Direct">
+                  <startpoint startx="314" starty="252"/>
+                  <endpoint endx="463" endy="252"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="ulVHlv54mKnYC" localid="ucEUEEJHgSZJp" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="ufdN7CFw5igJF" widgetbid="ukaRKOEKxPznj" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="u2XlklNKYUeQB" localid="u7xt9mFpTtOLQ" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="542" y="312" width="14" height="20" isinstance="0" showstereotype="2" text="1" pretext="" posttext="" role="701"/>
+                <floatingtext xmi.id="uciW4WaNo84ri" localid="u3U2EBHMo2SnM" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="542" y="370" width="14" height="20" isinstance="0" showstereotype="2" text="1" pretext="" posttext="" role="702"/>
+                <linepath layout="Direct">
+                  <startpoint startx="540" starty="310"/>
+                  <endpoint endx="540" endy="392.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uI0oz2yUV2eT6" localid="uV5rrYqKo1s4W" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="ukaRKOEKxPznj" widgetbid="u6MEioUEkTpBy" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <floatingtext xmi.id="uUZsgtIhvfVh9" localid="ua9GCmYGX7PoA" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="447" y="434" width="14" height="20" isinstance="0" showstereotype="2" text="1" pretext="" posttext="" role="701"/>
+                <linepath layout="Direct">
+                  <startpoint startx="463" starty="456"/>
+                  <endpoint endx="325" endy="456"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+          <diagram xmi.id="uxN2x7fyW7a7M" name="Yathish 192420066-sequence" type="3" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1" autoincrementsequence="0">
+            <widgets>
+              <objectwidget xmi.id="uVBSICgePEVr4" localid="uYIBJptuhGSbM" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="117" y="80" width="50" height="26" isinstance="0" showstereotype="2" drawasactor="0" multipleinstance="0" decon="0"/>
+              <objectwidget xmi.id="uJBqxQzMhoDlM" localid="uLlUYiMG0IZPX" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="333" y="80" width="67" height="26" isinstance="0" showstereotype="2" drawasactor="0" multipleinstance="0" decon="0"/>
+              <objectwidget xmi.id="uNCapFD4aWaZl" localid="ulfqyuU16znWg" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="235" y="80" width="56" height="26" isinstance="0" showstereotype="2" drawasactor="0" multipleinstance="0" decon="0"/>
+              <floatingtext xmi.id="uKsQ1nXFbEosB" localid="u1NsfYmeYqOpl" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="174" y="123" width="44" height="20" isinstance="0" showstereotype="2" text="1:login" pretext="" posttext="" role="700"/>
+              <floatingtext xmi.id="uOmDMVIkZwixy" localid="ukLW64Rj4zdLP" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="293" y="180" width="46" height="20" isinstance="0" showstereotype="2" text="2:verify" pretext="" posttext="" role="700"/>
+              <floatingtext xmi.id="uy6OoEpp6qZkX" localid="u4jW0BCUVe2Hv" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="205" y="196" width="51" height="20" isinstance="0" showstereotype="2" text="3:search" pretext="" posttext="" role="700"/>
+              <floatingtext xmi.id="uPm0UQNp3FRlb" localid="uFczjd1cgUUsG" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="195" y="229" width="38" height="20" isinstance="0" showstereotype="2" text="5:find" pretext="" posttext="" role="700"/>
+              <floatingtext xmi.id="uJBLMZqhwtkB6" localid="uDfWhYL5URncH" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="224" y="268" width="47" height="20" isinstance="0" showstereotype="2" text="6:dislay" pretext="" posttext="" role="700"/>
+              <floatingtext xmi.id="u9OKYvzVquBMZ" localid="uH0smAS3TAxME" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="297" y="304" width="38" height="20" isinstance="0" showstereotype="2" text="7:find" pretext="" posttext="" role="700"/>
+              <floatingtext xmi.id="uukMLhWTFhbIR" localid="uLJEe9gdDMcLE" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="298" y="348" width="40" height="20" isinstance="0" showstereotype="2" text="8:save" pretext="" posttext="" role="700"/>
+              <floatingtext xmi.id="uDXODWpC0VJ7t" localid="ud0jCfDwLEcj7" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="209" y="404" width="58" height="20" isinstance="0" showstereotype="2" text="9:confirm" pretext="" posttext="" role="700"/>
+            </widgets>
+            <messages>
+              <messagewidget xmi.id="u48ZQLC7aAttf" localid="uFQGPtgWawMte" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="134" y="291" width="129" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="ulfqyuU16znWg" widgetbid="uYIBJptuhGSbM" operation="" sequencemessagetype="1000"/>
+              <messagewidget xmi.id="u8TgJIUf8Hc9B" localid="uAz24J7BqWR1q" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="263" y="373" width="111" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="ulfqyuU16znWg" widgetbid="uLlUYiMG0IZPX" operation="" sequencemessagetype="1000"/>
+              <messagewidget xmi.id="uP7A6TZWuCP3y" localid="uitUZ9CVIoADd" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="134" y="424" width="129" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="ulfqyuU16znWg" widgetbid="uYIBJptuhGSbM" operation="" sequencemessagetype="1000"/>
+              <messagewidget xmi.id="uV4UtCDz0kYJ4" localid="uhF3vpWlwaGig" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="142" y="251" width="129" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="uYIBJptuhGSbM" widgetbid="ulfqyuU16znWg" operation="" sequencemessagetype="1000"/>
+              <messagewidget xmi.id="uJ5FeIy3w65aO" localid="uLKznAA9mEySM" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="142" y="139" width="129" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="uYIBJptuhGSbM" widgetbid="ulfqyuU16znWg" operation="" sequencemessagetype="1000"/>
+              <messagewidget xmi.id="uVPBi4yHBbG6B" localid="u10hOpaRvmSOR" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="263" y="204" width="111" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="ulfqyuU16znWg" widgetbid="uLlUYiMG0IZPX" operation="" sequencemessagetype="1000"/>
+              <messagewidget xmi.id="uAgMz9VUc09ZK" localid="umCszw1ddLdeZ" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="142" y="170" width="129" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="uYIBJptuhGSbM" widgetbid="ulfqyuU16znWg" operation="" sequencemessagetype="1000"/>
+              <messagewidget xmi.id="un4ePm2d3ysLP" localid="uXhipYYhP9FAU" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="255" y="320" width="111" height="20" isinstance="0" showstereotype="2" seqnum="" widgetaid="uLlUYiMG0IZPX" widgetbid="ulfqyuU16znWg" operation="" sequencemessagetype="1000"/>
+            </messages>
+            <associations/>
+          </diagram>
+          <diagram xmi.id="uvctXLciHhruI" name="Yathish 192420066-acticity" type="5" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <statewidget xmi.id="u9uZ4XXdZOlW0" localid="uSGXhEVTOKJi5" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="135.5" y="314" width="104.5" height="27" isinstance="0" showstereotype="2" statename="buy boook" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="u9fYxVVNRzh1e" localid="uRxb3A6zvNAi2" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="133.75" y="239" width="108" height="26" isinstance="0" showstereotype="2" statename="view list of books" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="u6lLMqokF9dzq" localid="uAHJqcVFnT6I3" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="180.25" y="434" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="2">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="u70TfKX6h8Tgj" localid="uSrvzMiu12T6t" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="177" y="114" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="0">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uUoxQgeJBFHUI" localid="u34Ul3vZowEn4" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="125.75" y="375" width="124" height="26" isinstance="0" showstereotype="2" statename="download free book" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="u8eVy8O4qljMI" localid="un9wxKzOkuRTy" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="345" y="110" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="0">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uT7DIA6mV5ah4" localid="u1AcTZLZktpqP" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="138" y="167" width="99.5" height="29" isinstance="0" showstereotype="2" statename="login" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uUZe3qBXKTS5F" localid="uYxlUTbbKVbal" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="303.5" y="155.5" width="98" height="26" isinstance="0" showstereotype="2" statename="login" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uEpZLn766Ofdz" localid="uNaCNK4smhiih" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="311" y="213" width="90.5" height="26" isinstance="0" showstereotype="2" statename="add/view" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="u6tzUvXBEIBN7" localid="uoxPazGbuEdmZ" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="314.25" y="265" width="84" height="26" isinstance="0" showstereotype="2" statename="manage" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uMVvSfHpfyObF" localid="uc2lQxIiuZRk6" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="316.5" y="327.5" width="85" height="26" isinstance="0" showstereotype="2" statename="payment" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uLr7qtv3Pid77" localid="uweuVzQETvO9T" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="351.5" y="419" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="2">
+                <Activities/>
+              </statewidget>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="uhuLEBeLGUQW5" localid="u4GADdhggIOUP" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uT7DIA6mV5ah4" widgetbid="u9fYxVVNRzh1e" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="187.75" starty="196"/>
+                  <endpoint endx="187.75" endy="239"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="u6aDBn1Nhf7gh" localid="uE7b3dfFR9UBX" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uMVvSfHpfyObF" widgetbid="uLr7qtv3Pid77" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="359" starty="353.5"/>
+                  <endpoint endx="359" endy="419"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uRugPo5zTiV8y" localid="u6Ur3Odq8fLBz" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="u9uZ4XXdZOlW0" widgetbid="uUoxQgeJBFHUI" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="187.75" starty="341"/>
+                  <endpoint endx="187.75" endy="375"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uO0bfnmS2svjm" localid="uQh6Ia9rkm7Kd" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="u70TfKX6h8Tgj" widgetbid="uT7DIA6mV5ah4" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="184.906" starty="129"/>
+                  <endpoint endx="186.965" endy="167"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="umaCN7fH37JbO" localid="uQQekk5UqHsfv" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="u8eVy8O4qljMI" widgetbid="uUZe3qBXKTS5F" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="352.5" starty="125"/>
+                  <endpoint endx="352.5" endy="155.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uhsfuMuEjomot" localid="ubxePkDWJOVGm" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uUZe3qBXKTS5F" widgetbid="uEpZLn766Ofdz" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="353.348" starty="181.5"/>
+                  <endpoint endx="355.402" endy="213"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uYxEwhfSOOFUp" localid="uahD2bPxKcvZ2" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uUoxQgeJBFHUI" widgetbid="u6lLMqokF9dzq" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="187.75" starty="401"/>
+                  <endpoint endx="187.75" endy="434"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uOMJX2d6cxcTN" localid="uOJ0Tj5WjfmHE" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uUZe3qBXKTS5F" widgetbid="uEpZLn766Ofdz" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="353.348" starty="181.5"/>
+                  <endpoint endx="355.402" endy="213"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="u3u2uBJi88wHM" localid="u7pCk6llWNG9w" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uEpZLn766Ofdz" widgetbid="u6tzUvXBEIBN7" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="356.25" starty="239"/>
+                  <endpoint endx="356.25" endy="265"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="u3hrNcpZy52lb" localid="uLWlSHQwznQiT" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="u9fYxVVNRzh1e" widgetbid="u9uZ4XXdZOlW0" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="187.75" starty="265"/>
+                  <endpoint endx="187.75" endy="314"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uEObJgBbfjPnU" localid="ul0uyxtEpwmfX" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="u6tzUvXBEIBN7" widgetbid="uMVvSfHpfyObF" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="356.822" starty="291"/>
+                  <endpoint endx="358.428" endy="327.5"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+          <diagram xmi.id="utrDQeSEtwKkW" name="Yathish 192420066-state" type="5" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <statewidget xmi.id="ucXQPYp7LlGkL" localid="usXtUf4Kz4W9U" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="155" y="516" width="90" height="26" isinstance="0" showstereotype="2" statename="backup stored" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uVZtPwxmRNoLh" localid="upIyGhTeFL6hO" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="313" y="527" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="2">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uIzVzRyn6yHFw" localid="uFFkmcsJbnmDl" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="152.5" y="455" width="92.5" height="26" isinstance="0" showstereotype="2" statename="save history" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uHFNz2M7wnPuC" localid="uwRSKvl4hysCP" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="143" y="196" width="93" height="26" isinstance="0" showstereotype="2" statename="login" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uAxXQ58Z8rjk2" localid="u0FDg3cKOVdfC" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="143" y="319" width="103" height="26" isinstance="0" showstereotype="2" statename="book selected" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uxG5dVY4fSbdF" localid="uegAnOe4LguCw" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="178" y="141" width="15" height="15" isinstance="0" showstereotype="2" statename="" documentation="" statetype="0">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uMN2EmePlQgmF" localid="u6QbXwmXpl1WC" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="143" y="255" width="96" height="26" isinstance="0" showstereotype="2" statename="book search" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+              <statewidget xmi.id="uV6ivGytmYzBr" localid="uCRnWWKWyOz91" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="151.5" y="384" width="94.5" height="26" isinstance="0" showstereotype="2" statename="reading" documentation="" statetype="1">
+                <Activities/>
+              </statewidget>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="uM3lN5PZWMRHP" localid="uYtvg3KDY9dVj" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uIzVzRyn6yHFw" widgetbid="ucXQPYp7LlGkL" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="199.016" starty="481"/>
+                  <endpoint endx="199.734" endy="516"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uTKobGq1bEwDl" localid="udYqDfEgdZpI5" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uxG5dVY4fSbdF" widgetbid="uHFNz2M7wnPuC" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="185.996" starty="156"/>
+                  <endpoint endx="188.64" endy="196"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uDCzeKqsTaZRH" localid="um4Cc1NijmUF4" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uAxXQ58Z8rjk2" widgetbid="uV6ivGytmYzBr" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="195.35" starty="345"/>
+                  <endpoint endx="197.9" endy="384"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="ulFX0GzJKNHHz" localid="ucmmfWHaIFTFe" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uV6ivGytmYzBr" widgetbid="uIzVzRyn6yHFw" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="198.75" starty="410"/>
+                  <endpoint endx="198.75" endy="455"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="ujV6UTpN4tZbZ" localid="u3NW2sqDbEBQM" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="ucXQPYp7LlGkL" widgetbid="uVZtPwxmRNoLh" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="245" starty="531.054"/>
+                  <endpoint endx="313" endy="534.158"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uMlLZQn5RM9nu" localid="u8yddVWOxU66e" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uHFNz2M7wnPuC" widgetbid="uMN2EmePlQgmF" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="189.831" starty="222"/>
+                  <endpoint endx="190.669" endy="255"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uAF1qGYajbTQi" localid="uMMc2JxGcutZq" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="514" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900" roleAdoc="" roleBdoc="" documentation="" widgetaid="uMN2EmePlQgmF" widgetbid="uAxXQ58Z8rjk2" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="191.711" starty="281"/>
+                  <endpoint endx="193.789" endy="319"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+          <diagram xmi.id="uw7opa2ST1cG4" name="Yathish 192420066-package" type="1" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <packagewidget xmi.id="ux6qDPpO0h4Ba" localid="uXGZXFx3LfsGD" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="109" y="186" width="157" height="116" isinstance="0" showstereotype="2" showdocumentation="0"/>
+              <packagewidget xmi.id="uvVUfuBI54BOR" localid="ueKLV3L5EEKVc" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="355" y="403" width="167" height="121" isinstance="0" showstereotype="2" showdocumentation="0"/>
+              <notewidget xmi.id="upN3hfDTRhvzu" localid="uPRL0biv3YX4T" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="391" y="265" width="120" height="32" isinstance="0" showstereotype="2" text="display" noteType="0"/>
+              <packagewidget xmi.id="uzw1aAQU3MU7L" localid="ugi8NnwW4AlnD" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="355" y="186" width="167" height="116" isinstance="0" showstereotype="2" showdocumentation="0"/>
+              <packagewidget xmi.id="u3xVYdFHz7ISk" localid="uuKuKzvg2YeKf" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="109" y="403" width="157" height="126" isinstance="0" showstereotype="2" showdocumentation="0"/>
+              <notewidget xmi.id="uBPQVMfKKdZ8Y" localid="uYR7PRtY4lL4g" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="109" y="249" width="120" height="32" isinstance="0" showstereotype="2" text="login" noteType="0"/>
+              <notewidget xmi.id="ucy3tZUf9Lm4b" localid="ut91oStQaN0Gt" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="378.5" y="461" width="120" height="32" isinstance="0" showstereotype="2" text="stored details" noteType="0"/>
+              <notewidget xmi.id="uWNYUH9DTYaTn" localid="ulyxW9HOs62VA" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="146" y="470" width="120" height="32" isinstance="0" showstereotype="2" text="confirm" noteType="0"/>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="uwGjyhZQllVJc" localid="uIuPHJIz70A5i" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="502" widgetaid="ux6qDPpO0h4Ba" widgetbid="uzw1aAQU3MU7L" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="266" starty="244"/>
+                  <endpoint endx="355" endy="244"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uxzTcX5FThIsi" localid="usITq18RHS0ua" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="502" widgetaid="uzw1aAQU3MU7L" widgetbid="uvVUfuBI54BOR" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="438.5" starty="302"/>
+                  <endpoint endx="438.5" endy="403"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="umjuhFFHQbx1C" localid="umBc89O0zkpQy" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="502" widgetaid="uvVUfuBI54BOR" widgetbid="u3xVYdFHz7ISk" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="355" starty="464.332"/>
+                  <endpoint endx="266" endy="465.218"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+        </diagrams>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Model" xmi:id="Use_Case_View" name="Use Case View" stereotype="folder">
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uWVxpzxPwvF4y" name="login"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uy6WSvZYlKy26" name="search e book"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uLcLQZGIuaGg7" name="read e book online"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uAEoMztZSihEC" name="view reading history"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="unJfbM2UWvpWQ" name="manage book details"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="ugr0hnMUdAzVU" name="store book details"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uE4uaIcTFREG2" name="backup all details"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="u4I5lgoqTenHJ" name="user"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="ubeZqexOstWFz" name="administrator"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="uI26L5AAermIr" name="internet server"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="u1qyDYaUL3fTy" name="database server"/>
+      <packagedElement xmi:type="uml:Actor" xmi:id="uFt209FXIVoH0" name="central management system"/>
+      <packagedElement xmi:type="uml:Association" xmi:id="uxV8DTF7FUILb" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="u9uwTi6KRAxTx" name="" type="u4I5lgoqTenHJ" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uVgOfPn7tH1Wh" name="" type="uWVxpzxPwvF4y" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="ugyyet9GVIdpw" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uybuyqgU0qVoY" name="" type="u4I5lgoqTenHJ" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ugbc3XU9wUeQE" name="" type="uy6WSvZYlKy26" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="u5nJXmNOEby2S" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uD97gQkadahsQ" name="" type="u4I5lgoqTenHJ" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uCqp1bohOjP9Z" name="" type="uLcLQZGIuaGg7" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uzuYsJ0c62uiM" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uZTXcZDONU4SR" name="" type="u4I5lgoqTenHJ" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="u4PFFfiURGmyL" name="" type="uAEoMztZSihEC" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uzIk9OrnwFKGx" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uMqrFo00pM7ja" name="" type="uFt209FXIVoH0" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="urXAfRjMbguFo" name="" type="uE4uaIcTFREG2" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uYOCkFcKWhzYn" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uKHDqBGmqCbsU" name="" type="uI26L5AAermIr" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uHsqGks1rPU6j" name="" type="uy6WSvZYlKy26" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uuGrOIgBqfRmK" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uVtSd0y1ZnxNv" name="" type="uI26L5AAermIr" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uF8m0ObkvChpI" name="" type="uLcLQZGIuaGg7" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="u2ao76VqgnRVb" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="upWnZYgRRpZTg" name="" type="u1qyDYaUL3fTy" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="u70og6lsDEmPr" name="" type="ugr0hnMUdAzVU" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uGNXfRmbtOsJd" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uYzsW06CALeU5" name="" type="u1qyDYaUL3fTy" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uAG4dZPMGxOZr" name="" type="unJfbM2UWvpWQ" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uBgA1XqU4Hqw2" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="u3wU1eb6phbAg" name="" type="u1qyDYaUL3fTy" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ut0JteTLmJlzS" name="" type="uE4uaIcTFREG2" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uXodQS2Dz0gEO" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uBYS5fqQqlnZH" name="" type="ubeZqexOstWFz" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="u9OL167iqw2zS" name="" type="unJfbM2UWvpWQ" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uyM5Kh4jPW1WE" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uQruycjvbi5B4" name="" type="ubeZqexOstWFz" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uooQuLBxxoEPy" name="" type="ugr0hnMUdAzVU" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <xmi:Extension extender="umbrello">
+        <diagrams resolution="96">
+          <diagram xmi.id="uyOxgeFqgYhuI" name="Yathish 192420066-use case" type="2" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <actorwidget xmi.id="ubeZqexOstWFz" localid="urPRl5M3pGIMi" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="872" y="138.5" width="106" height="106" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="uI26L5AAermIr" localid="ur1p4ijYrjxhJ" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="128.5" y="337" width="114" height="114" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="u1qyDYaUL3fTy" localid="ui97RtlVgZz2O" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="861" y="337" width="117" height="117" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="uWVxpzxPwvF4y" localid="u0ixiR2tUcMCX" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="464" y="146" width="117" height="51" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="uy6WSvZYlKy26" localid="ucVNoqtb2VKIF" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="465" y="225.5" width="115" height="51" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="u4I5lgoqTenHJ" localid="umxo7LZqOmlRZ" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="128.5" y="162.5" width="114" height="114" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="uAEoMztZSihEC" localid="ur7orfyLtsFWK" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="465" y="386.5" width="126" height="51" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="unJfbM2UWvpWQ" localid="u2nv9IdEeYtDw" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="461" y="461.5" width="128" height="51" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="uE4uaIcTFREG2" localid="uU21Os8bRdOi2" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="470" y="614" width="116" height="51" isinstance="0" showstereotype="2"/>
+              <boxwidget xmi.id="ujcR7Bt4lILbg" localid="uhGb7QBTihsvj" textcolor="#000000" linecolor="#000000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="334" y="127" width="377" height="560" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="uLcLQZGIuaGg7" localid="u93BguSngtyTP" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="467" y="312.5" width="116" height="51" isinstance="0" showstereotype="2"/>
+              <usecasewidget xmi.id="ugr0hnMUdAzVU" localid="uU5g9ap04GI4U" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="465" y="543" width="121" height="51" isinstance="0" showstereotype="2"/>
+              <actorwidget xmi.id="uFt209FXIVoH0" localid="ujtGtryoKMupZ" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="819" y="489" width="159" height="159" isinstance="0" showstereotype="2"/>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="uYOCkFcKWhzYn" localid="ukR9D9osdH7ws" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="uI26L5AAermIr" widgetbid="uy6WSvZYlKy26" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="242.5" starty="369.813"/>
+                  <endpoint endx="465" endy="275.399"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uuGrOIgBqfRmK" localid="ulgsopbZhNvfA" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="uI26L5AAermIr" widgetbid="uLcLQZGIuaGg7" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="242.5" starty="384.598"/>
+                  <endpoint endx="467" endy="347.567"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uxV8DTF7FUILb" localid="uM776lMi6Yhgk" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u4I5lgoqTenHJ" widgetbid="uWVxpzxPwvF4y" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="242.5" starty="211.381"/>
+                  <endpoint endx="464" endy="179.832"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="ugyyet9GVIdpw" localid="uhdruWnJMPzKa" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u4I5lgoqTenHJ" widgetbid="uy6WSvZYlKy26" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="242.5" starty="224.828"/>
+                  <endpoint endx="465" endy="245.625"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="u5nJXmNOEby2S" localid="uVA2cfywhkRSg" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u4I5lgoqTenHJ" widgetbid="uLcLQZGIuaGg7" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="242.5" starty="239.395"/>
+                  <endpoint endx="467" endy="317.756"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uzIk9OrnwFKGx" localid="uDrORzcI23RGM" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="uFt209FXIVoH0" widgetbid="uE4uaIcTFREG2" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="819" starty="583.735"/>
+                  <endpoint endx="586" endy="628.385"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="u2ao76VqgnRVb" localid="uYcXowcJnLl5N" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u1qyDYaUL3fTy" widgetbid="ugr0hnMUdAzVU" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="861" starty="421.187"/>
+                  <endpoint endx="583.575" endy="543"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uzuYsJ0c62uiM" localid="uM62rLxfC01Qv" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u4I5lgoqTenHJ" widgetbid="uAEoMztZSihEC" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="242.5" starty="251.536"/>
+                  <endpoint endx="482.63" endy="386.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uGNXfRmbtOsJd" localid="up4EYiCCY2CYE" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u1qyDYaUL3fTy" widgetbid="unJfbM2UWvpWQ" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="861" starty="409.068"/>
+                  <endpoint endx="589" endy="472.156"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uyM5Kh4jPW1WE" localid="uzrkzOpRSJ1Fq" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="ubeZqexOstWFz" widgetbid="ugr0hnMUdAzVU" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="872" starty="244.5"/>
+                  <endpoint endx="586" endy="543"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uXodQS2Dz0gEO" localid="uQ96SCtrsBXLX" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="ubeZqexOstWFz" widgetbid="unJfbM2UWvpWQ" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="872" starty="230.654"/>
+                  <endpoint endx="559.518" endy="461.5"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uBgA1XqU4Hqw2" localid="uZuHDz9wRi9Dn" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u1qyDYaUL3fTy" widgetbid="uE4uaIcTFREG2" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="861" starty="431.96"/>
+                  <endpoint endx="568.915" endy="614"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+        </diagrams>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Model" xmi:id="Component_View" name="Component View" stereotype="folder">
+      <packagedElement xmi:type="uml:Component" xmi:id="uZgTCd09RX2tG" name="user interface" executable="0"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="uW6kGe6lz4drV" name="E-book module" executable="0"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="uiCeTcilSENxi" name="Reading module" executable="0"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="uy9wtH5Ohdgyp" name="database module" executable="0"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="uO3LIDwCv74ry" name="backup module" executable="0"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="u7eXLE1rpyX2k" name="" client="uW6kGe6lz4drV" supplier="uiCeTcilSENxi"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="uzEsymZV57cNz" name="" client="uZgTCd09RX2tG" supplier="uW6kGe6lz4drV"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="upj6wd24Krm8q" name="" client="uiCeTcilSENxi" supplier="uy9wtH5Ohdgyp"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="usqPbNpuV4TvY" name="" client="uy9wtH5Ohdgyp" supplier="uO3LIDwCv74ry"/>
+      <xmi:Extension extender="umbrello">
+        <diagrams resolution="96">
+          <diagram xmi.id="uRiSAeUte4KeW" name="Yathish 192420066-component" type="7" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <componentwidget xmi.id="uy9wtH5Ohdgyp" localid="uhXKSsOqWWRt7" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="246" y="446" width="157" height="62" isinstance="0" showstereotype="2"/>
+              <componentwidget xmi.id="uZgTCd09RX2tG" localid="umYh53mMRVhXg" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="124" y="184" width="137" height="62" isinstance="0" showstereotype="2"/>
+              <componentwidget xmi.id="uW6kGe6lz4drV" localid="uwmXcYlhzlrLN" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="403" y="184" width="144" height="62" isinstance="0" showstereotype="2"/>
+              <componentwidget xmi.id="uiCeTcilSENxi" localid="uu50Y6Apepaug" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="403" y="324" width="151" height="62" isinstance="0" showstereotype="2"/>
+              <componentwidget xmi.id="uO3LIDwCv74ry" localid="u39oarTGH0RJT" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="124" y="571" width="146" height="62" isinstance="0" showstereotype="2"/>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="uzEsymZV57cNz" localid="uC0piHNItN2Tv" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="502" widgetaid="uZgTCd09RX2tG" widgetbid="uW6kGe6lz4drV" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="261" starty="215"/>
+                  <endpoint endx="403" endy="215"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="usqPbNpuV4TvY" localid="u02ZTYGWwp112" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="502" widgetaid="uy9wtH5Ohdgyp" widgetbid="uO3LIDwCv74ry" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="292.88" starty="508"/>
+                  <endpoint endx="228.62" endy="571"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="u7eXLE1rpyX2k" localid="uq9UOt9DsGDAa" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="502" widgetaid="uW6kGe6lz4drV" widgetbid="uiCeTcilSENxi" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="475.775" starty="246"/>
+                  <endpoint endx="477.725" endy="324"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="upj6wd24Krm8q" localid="uJY1Y0uniJAxF" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="502" widgetaid="uiCeTcilSENxi" widgetbid="uy9wtH5Ohdgyp" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="439.369" starty="386"/>
+                  <endpoint endx="363.631" endy="446"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+        </diagrams>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Model" xmi:id="Deployment_View" name="Deployment View" stereotype="folder">
+      <packagedElement xmi:type="uml:Node" xmi:id="umjBvE6wKFtKT" name="user device"/>
+      <packagedElement xmi:type="uml:Node" xmi:id="umdCPRPJ53wsu" name="central server"/>
+      <packagedElement xmi:type="uml:Node" xmi:id="u3ANkrdIgl3VN" name="database serevr"/>
+      <packagedElement xmi:type="uml:Node" xmi:id="uiBhfWR5RMqId" name="backup server"/>
+      <packagedElement xmi:type="uml:Association" xmi:id="urAY9rrGVetLv" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ugc3o4uPlKAUY" name="" type="umjBvE6wKFtKT" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ub23Ix9KQ5ayr" name="" type="umdCPRPJ53wsu" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uvupP3ITEeamB" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="ufn7M63G5IpSh" name="" type="umdCPRPJ53wsu" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uPwW9h3zkBasP" name="" type="u3ANkrdIgl3VN" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="uDBGB9UW9qfOE" name="">
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uIbPSqBl8kZAA" name="" type="u3ANkrdIgl3VN" aggregation="none" isNavigable="true" changeability="changeable"/>
+        <ownedEnd xmi:type="uml:AssociationEnd" xmi:id="uEj7nigO9kH5h" name="" type="uiBhfWR5RMqId" aggregation="none" isNavigable="true" changeability="changeable"/>
+      </packagedElement>
+      <xmi:Extension extender="umbrello">
+        <diagrams resolution="96">
+          <diagram xmi.id="u4Dza8inQ9Z5I" name="Yathish 192420066-Yathish 192420066" type="8" documentation="" backgroundcolor="#ffffff" usebackgroundcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" griddotcolor="#d3d3d3" linecolor="#990000" linewidth="0" textcolor="#000000" usefillcolor="1" usealignmentguides="1" showattribassocs="1" showatts="1" showattsig="1" showops="1" showopsig="1" showpackage="1" showpubliconly="0" showscope="1" showdocumentation="0" showstereotype="2" localid="-1" showgrid="0" snapgrid="0" snapcsgrid="0" snapx="25" snapy="25" zoom="100" canvasheight="800" canvaswidth="1100" isopen="1">
+            <widgets>
+              <notewidget xmi.id="uq0XeInmtaf8s" localid="um8sVjphPfRMJ" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="428" y="481" width="120" height="32" isinstance="0" showstereotype="2" text="book records" noteType="0"/>
+              <notewidget xmi.id="uctr7ZTd16kNI" localid="u524jfD6iDgaR" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="428" y="210.5" width="120" height="32" isinstance="0" showstereotype="2" text="e- book system&#10;" noteType="0"/>
+              <notewidget xmi.id="uzPrrgvTvcUso" localid="uOBxe6KrTC4d4" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="139.5" y="545" width="120" height="32" isinstance="0" showstereotype="2" text="stored records" noteType="0"/>
+              <notewidget xmi.id="uRRACr3rVxHNi" localid="uLBmxOfqpplXj" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" x="139.5" y="226.5" width="120" height="32" isinstance="0" showstereotype="2" text="mobile/pc&#10;" noteType="0"/>
+              <nodewidget xmi.id="umdCPRPJ53wsu" localid="uaShlGLu6iyJd" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="401" y="163.5" width="196" height="158" isinstance="0" showstereotype="2"/>
+              <nodewidget xmi.id="umjBvE6wKFtKT" localid="uejbc5KAZO831" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="111" y="180" width="199" height="171" isinstance="0" showstereotype="2"/>
+              <nodewidget xmi.id="u3ANkrdIgl3VN" localid="u1UqyisjZyizB" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="379" y="378" width="218" height="158" isinstance="0" showstereotype="2"/>
+              <nodewidget xmi.id="uiBhfWR5RMqId" localid="ueE55QW3JUmLP" textcolor="#000000" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" fillcolor="#ffffc0" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="0" x="111" y="497" width="239" height="160" isinstance="0" showstereotype="2"/>
+            </widgets>
+            <messages/>
+            <associations>
+              <assocwidget xmi.id="uvupP3ITEeamB" localid="uuKWgNuyi3RQJ" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="umdCPRPJ53wsu" widgetbid="u3ANkrdIgl3VN" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="494.949" starty="321.5"/>
+                  <endpoint endx="492.051" endy="378"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="uDBGB9UW9qfOE" localid="uvYu6nDCce3Rv" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="u3ANkrdIgl3VN" widgetbid="uiBhfWR5RMqId" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="379" starty="536"/>
+                  <endpoint endx="350" endy="577"/>
+                </linepath>
+              </assocwidget>
+              <assocwidget xmi.id="urAY9rrGVetLv" localid="uwh7HsvpHzLxM" textcolor="none" linecolor="#990000" linewidth="0" usefillcolor="1" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" fillcolor="none" font="Segoe UI,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0" autoresize="1" seqnum="" type="503" widgetaid="umjBvE6wKFtKT" widgetbid="umdCPRPJ53wsu" indexa="0" totalcounta="0" indexb="0" totalcountb="0">
+                <linepath layout="Direct">
+                  <startpoint startx="310" starty="257.568"/>
+                  <endpoint endx="401" endy="250.313"/>
+                </linepath>
+              </assocwidget>
+            </associations>
+          </diagram>
+        </diagrams>
+      </xmi:Extension>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Model" xmi:id="Entity_Relationship_Model" name="Entity Relationship Model" stereotype="folder"/>
+  </uml:Model>
+  <xmi:Extension extender="umbrello">
+    <docsettings viewid="uw7opa2ST1cG4" documentation="" uniqueid="uNXQeUDR3rmd3"/>
+    <listview>
+      <listitem id="Views" type="800" open="1">
+        <listitem id="Component_View" type="821" open="1">
+          <listitem id="uRiSAeUte4KeW" type="819" label="Yathish 192420066-component" open="0"/>
+          <listitem id="uO3LIDwCv74ry" type="822" open="1"/>
+          <listitem id="uy9wtH5Ohdgyp" type="822" open="1"/>
+          <listitem id="uW6kGe6lz4drV" type="822" open="1"/>
+          <listitem id="uiCeTcilSENxi" type="822" open="1"/>
+          <listitem id="uZgTCd09RX2tG" type="822" open="1"/>
+        </listitem>
+        <listitem id="Deployment_View" type="827" open="1">
+          <listitem id="u4Dza8inQ9Z5I" type="825" label="Yathish 192420066-Yathish 192420066" open="0"/>
+          <listitem id="uiBhfWR5RMqId" type="828" open="1"/>
+          <listitem id="umdCPRPJ53wsu" type="828" open="1"/>
+          <listitem id="u3ANkrdIgl3VN" type="828" open="1"/>
+          <listitem id="umjBvE6wKFtKT" type="828" open="1"/>
+        </listitem>
+        <listitem id="Entity_Relationship_Model" type="836" open="1"/>
+        <listitem id="Logical_View" type="801" open="1">
+          <listitem id="uvctXLciHhruI" type="808" label="Yathish 192420066-acticity" open="0"/>
+          <listitem id="uUwUEhCxR40HY" type="807" label="Yathish 192420066-class daigram" open="0"/>
+          <listitem id="uw7opa2ST1cG4" type="807" label="Yathish 192420066-package" open="0"/>
+          <listitem id="uxN2x7fyW7a7M" type="810" label="Yathish 192420066-sequence" open="0"/>
+          <listitem id="utrDQeSEtwKkW" type="808" label="Yathish 192420066-state" open="0"/>
+          <listitem id="u3xVYdFHz7ISk" type="818" open="1"/>
+          <listitem id="ux6qDPpO0h4Ba" type="818" open="1"/>
+          <listitem id="udxp3IoTHRsSl" type="807" label="class diagram" open="0"/>
+          <listitem id="uJBqxQzMhoDlM" type="813" open="1"/>
+          <listitem id="u6MEioUEkTpBy" type="813" open="1">
+            <listitem id="uYglsdaEMuMXi" type="815" open="0"/>
+            <listitem id="uSRDBpfMHFkYy" type="814" open="0"/>
+            <listitem id="u9ieYzzmTsJi1" type="814" open="0"/>
+            <listitem id="uK9vOVfY99yX4" type="815" open="0"/>
+          </listitem>
+          <listitem id="uvVUfuBI54BOR" type="818" open="1"/>
+          <listitem id="Datatypes" type="830" open="0">
+            <listitem id="uC5sx9MiIBnSi" type="829" open="0"/>
+            <listitem id="ubLikMprqbGgk" type="829" open="0"/>
+            <listitem id="uB0WWYo9KfQL2" type="829" open="0"/>
+            <listitem id="uSi2uxQzcTLrb" type="829" open="0"/>
+            <listitem id="u3YXaIICixpJL" type="829" open="0"/>
+            <listitem id="uocR8aIrm6Jy3" type="829" open="0"/>
+            <listitem id="uoBum9x5tOxb4" type="829" open="0"/>
+            <listitem id="u74e8Gkn57DfN" type="829" open="0"/>
+            <listitem id="uTPoyqQPXfoPT" type="829" open="0"/>
+            <listitem id="uVvXZjbuwOrSQ" type="829" open="0"/>
+            <listitem id="uxV2OepSk31nt" type="829" open="0"/>
+            <listitem id="uZH6EWyPGph47" type="829" open="0"/>
+            <listitem id="uttktQ6tbbYtQ" type="829" open="0"/>
+            <listitem id="uX4abDLqoSQ9J" type="829" open="0"/>
+          </listitem>
+          <listitem id="ufdN7CFw5igJF" type="813" open="1">
+            <listitem id="uoXKJdVKxwmFY" type="814" open="0"/>
+            <listitem id="u4weLhq29TENA" type="814" open="0"/>
+            <listitem id="uNsQLcE9P39q1" type="815" open="0"/>
+            <listitem id="uHqIV8YNazjiL" type="814" open="0"/>
+            <listitem id="uR8B4Do9YtvCT" type="815" open="0"/>
+          </listitem>
+          <listitem id="uzw1aAQU3MU7L" type="818" open="1"/>
+          <listitem id="ukaRKOEKxPznj" type="813" open="1">
+            <listitem id="u8OODMOP8x6Ix" type="814" open="0"/>
+            <listitem id="uNAZxKKH4S6EN" type="814" open="0"/>
+            <listitem id="uoAyLu5P5HmeH" type="815" open="0"/>
+          </listitem>
+          <listitem id="uNCapFD4aWaZl" type="813" open="1"/>
+          <listitem id="ubQdJEeE4j9X1" type="813" open="1">
+            <listitem id="u9ATIbrqz6HQK" type="814" open="0"/>
+            <listitem id="utKDCf2Ke91fa" type="815" open="0"/>
+            <listitem id="uD94J1y4KpjgR" type="815" open="0"/>
+            <listitem id="uInIU0ZjDv56X" type="814" open="0"/>
+            <listitem id="urcDy5nm7vY8D" type="814" open="0"/>
+          </listitem>
+          <listitem id="uVBSICgePEVr4" type="813" open="1"/>
+        </listitem>
+        <listitem id="Use_Case_View" type="802" open="1">
+          <listitem id="uyOxgeFqgYhuI" type="805" label="Yathish 192420066-use case" open="0"/>
+          <listitem id="ubeZqexOstWFz" type="811" open="1"/>
+          <listitem id="uE4uaIcTFREG2" type="812" open="1"/>
+          <listitem id="uFt209FXIVoH0" type="811" open="1"/>
+          <listitem id="u1qyDYaUL3fTy" type="811" open="1"/>
+          <listitem id="uI26L5AAermIr" type="811" open="1"/>
+          <listitem id="uWVxpzxPwvF4y" type="812" open="1"/>
+          <listitem id="unJfbM2UWvpWQ" type="812" open="1"/>
+          <listitem id="uLcLQZGIuaGg7" type="812" open="1"/>
+          <listitem id="uy6WSvZYlKy26" type="812" open="1"/>
+          <listitem id="ugr0hnMUdAzVU" type="812" open="1"/>
+          <listitem id="u4I5lgoqTenHJ" type="811" open="1"/>
+          <listitem id="uAEoMztZSihEC" type="812" open="1"/>
+        </listitem>
+      </listitem>
+    </listview>
+    <codegeneration>
+      <codegenerator language="C++"/>
+    </codegeneration>
+  </xmi:Extension>
+</xmi:XMI>
